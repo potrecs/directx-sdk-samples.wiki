@@ -4,6 +4,9 @@ Shaderator is a productivity tool intended to speed up Compute Shader developmen
 # What problem does it solve?
 Due to the nature of GPUs shaders cannot be debugged. Developer writes one, then executes and hopes for the best that the result is correct. Hundreds of thousand threads execute the same kernel function writing data to output buffer which can only be looked up when the Dispatch finished. This tool compiles .hlsl shader code to C++ and enables developer to leverage Visual Studio functionality to quickly find problems in the code.
 
+# Will this work with any shader?
+No, this is just a prototype - a proof of concept. If there is interest, support for other shaders will be added.
+
 # Getting started
 
 1. Open ComputeShaderSort11\ComputeShaderSort11_2017_Win10.sln in VS 2017
