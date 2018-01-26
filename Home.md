@@ -4,7 +4,9 @@ In ComputeShaderSort11 project properties -> Debugging -> working directory -> s
 Put breakpoint anywhere in ComputeShaderSort11.hlsl shader file
 Press F5 to Debug
 
-![](http://oi67.tinypic.com/1zp6rvc.jpg)
+![](http://oi65.tinypic.com/358dwm1.jpg)
 
 VS will start regular debugging session and you will be able to debug the .hlsl shader code as C++ code. You can see all variables when you add them to watch.
 CPU shader is obviously very slow. The intention is to provide tools for faster Computer Shader development.
+
+![](http://oi67.tinypic.com/1zp6rvc.jpg)
